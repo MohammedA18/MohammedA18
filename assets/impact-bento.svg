@@ -1,0 +1,95 @@
+<svg width="1200" height="230" viewBox="0 0 1200 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="c1" x1="0" y1="0" x2="275" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="c2" x1="0" y1="0" x2="275" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+    <linearGradient id="c3" x1="0" y1="0" x2="275" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="c4" x1="0" y1="0" x2="275" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+      @keyframes barGrow1 { from { width: 0; } to { width: 222px; } }
+      @keyframes barGrow2 { from { width: 0; } to { width: 205px; } }
+      @keyframes barGrow3 { from { width: 0; } to { width: 215px; } }
+      @keyframes barGrow4 { from { width: 0; } to { width: 235px; } }
+      @keyframes fadeSlide {
+        0%, 100% { opacity: 0.85; }
+        50% { opacity: 1; }
+      }
+      .b1 { animation: barGrow1 1.4s ease-out forwards; }
+      .b2 { animation: barGrow2 1.6s ease-out forwards; }
+      .b3 { animation: barGrow3 1.8s ease-out forwards; }
+      .b4 { animation: barGrow4 2.0s ease-out forwards; }
+      .pulse { animation: fadeSlide 3s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="230" rx="16" fill="url(#bg)" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Card 1: RLHF & SFT -->
+  <g transform="translate(20, 20)">
+    <rect width="275" height="190" rx="12" fill="#0D1424" stroke="#1E293B" stroke-width="1.2"/>
+    <rect width="275" height="4" rx="2" fill="url(#c1)" class="pulse"/>
+    <text x="20" y="34" class="mono" font-size="11" fill="#38BDF8" letter-spacing="1">AI EVALUATION</text>
+    <text x="20" y="84" class="sans" font-size="42" font-weight="800" fill="#F8FAFC">500+</text>
+    <text x="20" y="110" class="sans" font-size="14" font-weight="600" fill="#CBD5E1">RLHF &amp; SFT Outputs Ranked</text>
+    <text x="20" y="132" class="sans" font-size="12.5" fill="#94A3B8">95%+ IAA &amp; rubric audit accuracy</text>
+    <rect x="20" y="156" width="235" height="7" rx="3.5" fill="#1E293B"/>
+    <rect x="20" y="156" width="222" height="7" rx="3.5" fill="url(#c1)" class="b1"/>
+    <text x="20" y="178" class="mono" font-size="10" fill="#7DD3FC">95%+ Inter-Annotator Agreement</text>
+  </g>
+
+  <!-- Card 2: RSI & Red Teaming -->
+  <g transform="translate(315, 20)">
+    <rect width="275" height="190" rx="12" fill="#0D1424" stroke="#1E293B" stroke-width="1.2"/>
+    <rect width="275" height="4" rx="2" fill="url(#c2)" class="pulse"/>
+    <text x="20" y="34" class="mono" font-size="11" fill="#C084FC" letter-spacing="1">RSI &amp; RED TEAMING</text>
+    <text x="20" y="84" class="sans" font-size="42" font-weight="800" fill="#F8FAFC">200+</text>
+    <text x="20" y="110" class="sans" font-size="14" font-weight="600" fill="#CBD5E1">RSI &amp; Golden Entries</text>
+    <text x="20" y="132" class="sans" font-size="12.5" fill="#94A3B8">100+ adversarial stress prompts</text>
+    <rect x="20" y="156" width="235" height="7" rx="3.5" fill="#1E293B"/>
+    <rect x="20" y="156" width="205" height="7" rx="3.5" fill="url(#c2)" class="b2"/>
+    <text x="20" y="178" class="mono" font-size="10" fill="#DDD6FE">-20% Hallucination Rate Achieved</text>
+  </g>
+
+  <!-- Card 3: Accenture Best Idea Award -->
+  <g transform="translate(610, 20)">
+    <rect width="275" height="190" rx="12" fill="#0D1424" stroke="#1E293B" stroke-width="1.2"/>
+    <rect width="275" height="4" rx="2" fill="url(#c3)" class="pulse"/>
+    <text x="20" y="34" class="mono" font-size="11" fill="#34D399" letter-spacing="1">ACCENTURE BEST IDEA AWARD</text>
+    <text x="20" y="84" class="sans" font-size="42" font-weight="800" fill="#F8FAFC">2.4 FTEs</text>
+    <text x="20" y="110" class="sans" font-size="14" font-weight="600" fill="#CBD5E1">Saved via Automation</text>
+    <text x="20" y="132" class="sans" font-size="12.5" fill="#94A3B8">Custom E2E workflow automation</text>
+    <rect x="20" y="156" width="235" height="7" rx="3.5" fill="#1E293B"/>
+    <rect x="20" y="156" width="215" height="7" rx="3.5" fill="url(#c3)" class="b3"/>
+    <text x="20" y="178" class="mono" font-size="10" fill="#6EE7B7">Mentored 30+ • Innovation SPOC</text>
+  </g>
+
+  <!-- Card 4: HCLTech & Ops Excellence -->
+  <g transform="translate(905, 20)">
+    <rect width="275" height="190" rx="12" fill="#0D1424" stroke="#1E293B" stroke-width="1.2"/>
+    <rect width="275" height="4" rx="2" fill="url(#c4)" class="pulse"/>
+    <text x="20" y="34" class="mono" font-size="11" fill="#FBBF24" letter-spacing="1">HCLTECH &amp; GLOBAL SLA</text>
+    <text x="20" y="84" class="sans" font-size="42" font-weight="800" fill="#F8FAFC">100%</text>
+    <text x="20" y="110" class="sans" font-size="14" font-weight="600" fill="#CBD5E1">On-Time Delivery &amp; 0 Backlog</text>
+    <text x="20" y="132" class="sans" font-size="12.5" fill="#94A3B8">15+ enterprise accounts • VPN/MTTR</text>
+    <rect x="20" y="156" width="235" height="7" rx="3.5" fill="#1E293B"/>
+    <rect x="20" y="156" width="235" height="7" rx="3.5" fill="url(#c4)" class="b4"/>
+    <text x="20" y="178" class="mono" font-size="10" fill="#FDE68A">24h SLA Audits • Zero Breaches</text>
+  </g>
+</svg>

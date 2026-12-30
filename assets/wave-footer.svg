@@ -1,0 +1,45 @@
+<svg width="1200" height="145" viewBox="0 0 1200 145" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#A78BFA" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.22"/>
+    </linearGradient>
+    <clipPath id="clipFooter">
+      <rect width="1200" height="145" rx="14"/>
+    </clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+      @keyframes waveShift1 {
+        0% { transform: translateX(0px); }
+        50% { transform: translateX(-80px); }
+        100% { transform: translateX(0px); }
+      }
+      @keyframes waveShift2 {
+        0% { transform: translateX(-60px); }
+        50% { transform: translateX(40px); }
+        100% { transform: translateX(-60px); }
+      }
+      .w1 { animation: waveShift1 9s ease-in-out infinite; }
+      .w2 { animation: waveShift2 12s ease-in-out infinite; }
+    </style>
+  </defs>
+  <g clip-path="url(#clipFooter)">
+    <rect width="1200" height="145" fill="#090E1A"/>
+    <path class="w1" d="M-120 75 C 120 20, 360 125, 600 70 C 840 15, 1080 120, 1320 65 L 1320 150 L -120 150 Z" fill="url(#waveGrad1)"/>
+    <path class="w2" d="M-120 90 C 160 130, 420 35, 680 85 C 940 135, 1140 45, 1340 90 L 1340 150 L -120 150 Z" fill="url(#waveGrad2)"/>
+    <text x="600" y="54" text-anchor="middle" class="sans" font-size="18" font-weight="700" fill="#F8FAFC">
+      Building Reliable, Rubric-Aligned AI Systems &amp; High-Precision Evaluation Pipelines
+    </text>
+    <text x="600" y="82" text-anchor="middle" class="mono" font-size="12.5" fill="#BAE6FD">
+      India (Global Remote / PST–EMEA Overlap)  •  mau493433@gmail.com  •  linkedin.com/in/mohammed-arbaz-ulla
+    </text>
+    <rect x="1" y="1" width="1198" height="143" rx="14" stroke="#1E293B" stroke-width="1.5"/>
+  </g>
+</svg>

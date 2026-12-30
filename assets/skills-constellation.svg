@@ -1,0 +1,76 @@
+<svg width="1200" height="330" viewBox="0 0 1200 330" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+      @keyframes glowBorder {
+        0%, 100% { stroke-opacity: 0.4; }
+        50% { stroke-opacity: 0.95; }
+      }
+      .glow-card { animation: glowBorder 4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="330" rx="16" fill="#090E1A" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="28" y="34" class="mono" font-size="12" fill="#38BDF8" letter-spacing="1.4">TECHNICAL COMPETENCIES &amp; AI SYSTEMS STACK</text>
+
+  <!-- Col 1: AI Training & Evaluation -->
+  <g transform="translate(24, 52)">
+    <rect width="274" height="256" rx="12" fill="#0D1526" stroke="#38BDF8" stroke-width="1.2" class="glow-card"/>
+    <text x="18" y="30" class="sans" font-size="15" font-weight="700" fill="#38BDF8">AI Training &amp; LLM Eval</text>
+    <line x1="18" y1="42" x2="256" y2="42" stroke="#1E293B"/>
+    <g class="mono" font-size="11.5" fill="#E2E8F0">
+      <rect x="18" y="56" width="238" height="24" rx="5" fill="#132238"/><text x="28" y="72">RLHF &amp; Supervised Fine-Tuning</text>
+      <rect x="18" y="86" width="238" height="24" rx="5" fill="#132238"/><text x="28" y="102">RSI Data Curation &amp; Grounding</text>
+      <rect x="18" y="116" width="238" height="24" rx="5" fill="#132238"/><text x="28" y="132">Rubric &amp; Reward Modeling</text>
+      <rect x="18" y="146" width="238" height="24" rx="5" fill="#132238"/><text x="28" y="162">Adversarial Red Teaming</text>
+      <rect x="18" y="176" width="238" height="24" rx="5" fill="#132238"/><text x="28" y="192">Hallucination &amp; Bias Detection</text>
+      <rect x="18" y="206" width="238" height="24" rx="5" fill="#132238"/><text x="28" y="222">IAA Audits &amp; Golden Responses</text>
+    </g>
+  </g>
+
+  <!-- Col 2: AI Systems & Automation -->
+  <g transform="translate(316, 52)">
+    <rect width="274" height="256" rx="12" fill="#0D1526" stroke="#A78BFA" stroke-width="1.2" class="glow-card"/>
+    <text x="18" y="30" class="sans" font-size="15" font-weight="700" fill="#C084FC">AI Systems &amp; Automation</text>
+    <line x1="18" y1="42" x2="256" y2="42" stroke="#1E293B"/>
+    <g class="mono" font-size="11.5" fill="#E2E8F0">
+      <rect x="18" y="56" width="238" height="24" rx="5" fill="#1E1B3A"/><text x="28" y="72">Python &amp; Evaluation Harnesses</text>
+      <rect x="18" y="86" width="238" height="24" rx="5" fill="#1E1B3A"/><text x="28" y="102">Workflow Process Automation</text>
+      <rect x="18" y="116" width="238" height="24" rx="5" fill="#1E1B3A"/><text x="28" y="132">Test Case &amp; Edge-Case Design</text>
+      <rect x="18" y="146" width="238" height="24" rx="5" fill="#1E1B3A"/><text x="28" y="162">Code &amp; Security Compliance QA</text>
+      <rect x="18" y="176" width="238" height="24" rx="5" fill="#1E1B3A"/><text x="28" y="192">Root Cause Analysis (RCA)</text>
+      <rect x="18" y="206" width="238" height="24" rx="5" fill="#1E1B3A"/><text x="28" y="222">Data Analytics &amp; KPI Dashboards</text>
+    </g>
+  </g>
+
+  <!-- Col 3: Network & Cybersecurity -->
+  <g transform="translate(608, 52)">
+    <rect width="274" height="256" rx="12" fill="#0D1526" stroke="#34D399" stroke-width="1.2" class="glow-card"/>
+    <text x="18" y="30" class="sans" font-size="15" font-weight="700" fill="#34D399">Network &amp; Cybersecurity</text>
+    <line x1="18" y1="42" x2="256" y2="42" stroke="#1E293B"/>
+    <g class="mono" font-size="11.5" fill="#E2E8F0">
+      <rect x="18" y="56" width="238" height="24" rx="5" fill="#0B2922"/><text x="28" y="72">CCNP (Valid 03/2024–03/2027)</text>
+      <rect x="18" y="86" width="238" height="24" rx="5" fill="#0B2922"/><text x="28" y="102">Enterprise VPN Engineering</text>
+      <rect x="18" y="116" width="238" height="24" rx="5" fill="#0B2922"/><text x="28" y="132">VoIP &amp; Int'l Wireline Ops</text>
+      <rect x="18" y="146" width="238" height="24" rx="5" fill="#0B2922"/><text x="28" y="162">Incident &amp; Escalation Mgmt</text>
+      <rect x="18" y="176" width="238" height="24" rx="5" fill="#0B2922"/><text x="28" y="192">MTTR &amp; Endpoint Diagnostics</text>
+      <rect x="18" y="206" width="238" height="24" rx="5" fill="#0B2922"/><text x="28" y="222">Network Security Triage</text>
+    </g>
+  </g>
+
+  <!-- Col 4: Leadership & Creative QA -->
+  <g transform="translate(900, 52)">
+    <rect width="276" height="256" rx="12" fill="#0D1526" stroke="#FBBF24" stroke-width="1.2" class="glow-card"/>
+    <text x="18" y="30" class="sans" font-size="15" font-weight="700" fill="#FBBF24">Leadership &amp; Linguistic QA</text>
+    <line x1="18" y1="42" x2="258" y2="42" stroke="#1E293B"/>
+    <g class="mono" font-size="11.5" fill="#E2E8F0">
+      <rect x="18" y="56" width="240" height="24" rx="5" fill="#2A200D"/><text x="28" y="72">E2E Lifecycle &amp; Order Mgmt</text>
+      <rect x="18" y="86" width="240" height="24" rx="5" fill="#2A200D"/><text x="28" y="102">Team Mentorship (30+ Members)</text>
+      <rect x="18" y="116" width="240" height="24" rx="5" fill="#2A200D"/><text x="28" y="132">Capacity &amp; SLA Forecasting</text>
+      <rect x="18" y="146" width="240" height="24" rx="5" fill="#2A200D"/><text x="28" y="162">Business &amp; Ad Copywriting</text>
+      <rect x="18" y="176" width="240" height="24" rx="5" fill="#2A200D"/><text x="28" y="192">Tone, Style &amp; Cultural Nuance</text>
+      <rect x="18" y="206" width="240" height="24" rx="5" fill="#2A200D"/><text x="28" y="222">B.E. Mechanical Engineering</text>
+    </g>
+  </g>
+</svg>

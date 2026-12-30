@@ -1,0 +1,173 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0D1526"/>
+      <stop offset="100%" stop-color="#09111E"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="60" y1="110" x2="720" y2="165" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="60" y1="0" x2="540" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.55"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="360" rx="18"/>
+    </clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(1.35); }
+      }
+      @keyframes floatSlow {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-7px); }
+      }
+      @keyframes dashFlow {
+        to { stroke-dashoffset: -48; }
+      }
+      @keyframes shimmerBar {
+        0% { opacity: 0.65; }
+        50% { opacity: 1; }
+        100% { opacity: 0.65; }
+      }
+      .live-dot { transform-box: fill-box; transform-origin: center; animation: pulseDot 2s ease-in-out infinite; }
+      .neural-group { animation: floatSlow 6s ease-in-out infinite; }
+      .edge-flow { stroke-dasharray: 6 6; animation: dashFlow 2.4s linear infinite; }
+      .bar-pulse { animation: shimmerBar 3s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="360" fill="url(#bgGrad)"/>
+    <rect width="1200" height="360" fill="url(#grid)"/>
+
+    <!-- Ambient Glows -->
+    <circle cx="960" cy="175" r="230" fill="url(#glowCyan)"/>
+    <circle cx="240" cy="310" r="200" fill="url(#glowViolet)"/>
+
+    <!-- Animated Neural / RLHF Alignment Graph (Right Side) -->
+    <g class="neural-group" transform="translate(770, 38)">
+      <rect x="0" y="0" width="380" height="284" rx="14" fill="#0B1220" fill-opacity="0.72" stroke="#1E293B" stroke-width="1.2"/>
+      <text x="18" y="25" class="mono" font-size="11" fill="#64748B" letter-spacing="1.2">RLHF / RSI ALIGNMENT PIPELINE</text>
+      <circle cx="354" cy="21" r="4" fill="#34D399" class="live-dot"/>
+
+      <!-- Edges -->
+      <path id="p1" d="M 48 95 C 110 95, 115 70, 175 70" stroke="#1E3A5F" stroke-width="2" fill="none"/>
+      <path id="p2" d="M 48 155 C 110 155, 115 145, 175 145" stroke="#1E3A5F" stroke-width="2" fill="none"/>
+      <path id="p3" d="M 48 215 C 110 215, 115 220, 175 220" stroke="#1E3A5F" stroke-width="2" fill="none"/>
+      <path id="p4" d="M 175 70 C 235 70, 240 125, 312 125" stroke="#312E81" stroke-width="2" fill="none"/>
+      <path id="p5" d="M 175 145 C 235 145, 240 145, 312 145" stroke="#312E81" stroke-width="2" fill="none"/>
+      <path id="p6" d="M 175 220 C 235 220, 240 165, 312 165" stroke="#312E81" stroke-width="2" fill="none"/>
+
+      <path d="M 48 95 C 110 95, 115 70, 175 70" class="edge-flow" stroke="#38BDF8" stroke-width="1.5" fill="none"/>
+      <path d="M 48 155 C 110 155, 115 145, 175 145" class="edge-flow" stroke="#818CF8" stroke-width="1.5" fill="none"/>
+      <path d="M 48 215 C 110 215, 115 220, 175 220" class="edge-flow" stroke="#34D399" stroke-width="1.5" fill="none"/>
+      <path d="M 175 70 C 235 70, 240 125, 312 125" class="edge-flow" stroke="#38BDF8" stroke-width="1.5" fill="none"/>
+      <path d="M 175 145 C 235 145, 240 145, 312 145" class="edge-flow" stroke="#A78BFA" stroke-width="1.5" fill="none"/>
+      <path d="M 175 220 C 235 220, 240 165, 312 165" class="edge-flow" stroke="#34D399" stroke-width="1.5" fill="none"/>
+
+      <!-- Traveling Signal Packets -->
+      <circle r="3.5" fill="#38BDF8">
+        <animateMotion dur="2.6s" repeatCount="indefinite" path="M 48 95 C 110 95, 115 70, 175 70"/>
+      </circle>
+      <circle r="3.5" fill="#A78BFA">
+        <animateMotion dur="2.2s" repeatCount="indefinite" path="M 48 155 C 110 155, 115 145, 175 145"/>
+      </circle>
+      <circle r="3.5" fill="#34D399">
+        <animateMotion dur="2.9s" repeatCount="indefinite" path="M 48 215 C 110 215, 115 220, 175 220"/>
+      </circle>
+      <circle r="3.5" fill="#38BDF8">
+        <animateMotion dur="2.4s" begin="0.6s" repeatCount="indefinite" path="M 175 70 C 235 70, 240 125, 312 125"/>
+      </circle>
+      <circle r="3.5" fill="#34D399">
+        <animateMotion dur="2.7s" begin="0.3s" repeatCount="indefinite" path="M 175 220 C 235 220, 240 165, 312 165"/>
+      </circle>
+
+      <!-- Nodes Layer 1 -->
+      <circle cx="48" cy="95" r="14" fill="#0F172A" stroke="#38BDF8" stroke-width="2"/>
+      <text x="48" y="99" text-anchor="middle" class="mono" font-size="9" fill="#E0F2FE">SFT</text>
+      <circle cx="48" cy="155" r="14" fill="#0F172A" stroke="#A78BFA" stroke-width="2"/>
+      <text x="48" y="159" text-anchor="middle" class="mono" font-size="9" fill="#EDE9FE">RSI</text>
+      <circle cx="48" cy="215" r="14" fill="#0F172A" stroke="#34D399" stroke-width="2"/>
+      <text x="48" y="219" text-anchor="middle" class="mono" font-size="9" fill="#D1FAE5">RED</text>
+
+      <!-- Nodes Layer 2 -->
+      <rect x="135" y="54" width="80" height="32" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+      <text x="175" y="74" text-anchor="middle" class="mono" font-size="10" fill="#BAE6FD">Rubric QA</text>
+      <rect x="135" y="129" width="80" height="32" rx="8" fill="#0F172A" stroke="#A78BFA" stroke-width="1.5"/>
+      <text x="175" y="149" text-anchor="middle" class="mono" font-size="10" fill="#DDD6FE">Reward</text>
+      <rect x="135" y="204" width="80" height="32" rx="8" fill="#0F172A" stroke="#34D399" stroke-width="1.5"/>
+      <text x="175" y="224" text-anchor="middle" class="mono" font-size="10" fill="#A7F3D0">Audit</text>
+
+      <!-- Output Node -->
+      <rect x="275" y="114" width="88" height="62" rx="12" fill="#111C33" stroke="#38BDF8" stroke-width="1.8"/>
+      <text x="319" y="140" text-anchor="middle" class="mono" font-size="10" font-weight="bold" fill="#38BDF8">ALIGNED</text>
+      <text x="319" y="157" text-anchor="middle" class="mono" font-size="11" font-weight="bold" fill="#34D399">95%+ IAA</text>
+
+      <text x="18" y="266" class="mono" font-size="10" fill="#94A3B8">Hallucination Delta: <tspan fill="#34D399" font-weight="bold">-20%</tspan>  |  SLA: <tspan fill="#38BDF8" font-weight="bold">100%</tspan></text>
+    </g>
+
+    <!-- Left Content -->
+    <g transform="translate(56, 44)">
+      <!-- Status Badge -->
+      <rect x="0" y="0" width="445" height="28" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+      <circle cx="18" cy="14" r="4.5" fill="#34D399" class="live-dot"/>
+      <text x="32" y="18" class="mono" font-size="11" fill="#CBD5E1" letter-spacing="0.6">OPEN TO AI TRAINER • RLHF/SFT/RSI • AI SYSTEMS ROLES</text>
+
+      <!-- Main Name -->
+      <text x="0" y="88" class="sans" font-size="48" font-weight="800" fill="url(#titleGrad)" letter-spacing="-0.8">MOHAMMED ARBAZ ULLA</text>
+
+      <!-- Subtitle -->
+      <text x="0" y="124" class="sans" font-size="19" font-weight="600" fill="#E2E8F0">
+        AI Trainer &amp; Evaluator  <tspan fill="#38BDF8">|</tspan>  RLHF, SFT &amp; RSI Data Specialist  <tspan fill="#38BDF8">|</tspan>  Network &amp; Automation Engineer
+      </text>
+
+      <!-- Animated Accent Bar -->
+      <rect x="0" y="144" width="520" height="3.5" rx="2" fill="url(#accentBar)" class="bar-pulse"/>
+
+      <!-- Summary Lines -->
+      <text x="0" y="178" class="sans" font-size="14.5" fill="#94A3B8">
+        7+ years across frontier LLM evaluation (RLHF, SFT, RSI), workflow automation, and global telecom/VPN ops.
+      </text>
+      <text x="0" y="200" class="sans" font-size="14.5" fill="#94A3B8">
+        Combining Mechanical Engineering rigor, CCNP cybersecurity depth, and rubric-aligned AI quality assurance.
+      </text>
+
+      <!-- Highlight Pills -->
+      <g transform="translate(0, 224)">
+        <rect x="0" y="0" width="175" height="32" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.5"/>
+        <text x="87" y="20" text-anchor="middle" class="mono" font-size="11.5" fill="#7DD3FC">Accenture: 2.4 FTEs Saved</text>
+
+        <rect x="187" y="0" width="165" height="32" rx="8" fill="#0F172A" stroke="#A78BFA" stroke-opacity="0.5"/>
+        <text x="269" y="20" text-anchor="middle" class="mono" font-size="11.5" fill="#DDD6FE">HCLTech: 15+ Accounts</text>
+
+        <rect x="364" y="0" width="156" height="32" rx="8" fill="#0F172A" stroke="#34D399" stroke-opacity="0.5"/>
+        <text x="442" y="20" text-anchor="middle" class="mono" font-size="11.5" fill="#6EE7B7">CCNP (2024–2027)</text>
+
+        <rect x="532" y="0" width="145" height="32" rx="8" fill="#0F172A" stroke="#FBBF24" stroke-opacity="0.5"/>
+        <text x="604" y="20" text-anchor="middle" class="mono" font-size="11.5" fill="#FDE68A">PST–EMEA Overlap</text>
+      </g>
+    </g>
+
+    <!-- Outer Border -->
+    <rect x="1" y="1" width="1198" height="358" rx="18" stroke="#1E293B" stroke-width="1.5"/>
+  </g>
+</svg>

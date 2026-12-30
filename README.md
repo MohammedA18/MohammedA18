@@ -125,8 +125,7 @@ Results-driven **AI Evaluation Engineer, AI Trainer, SSE Rubrics Specialist, and
 
 | Repository | Domain | Highlights |
 | :--- | :--- | :--- |
-| [**`ai-terminal-compact-bench`**](https://github.com/MohammedA18/ai-terminal-compact-bench) | **Terminal Bench • SSE Rubrics • Relay Bench** | Python evaluation suite across **SWE, Agentic AI, Scientific Computing, Mechanical & Aerospace Engineering, Physics/Math & CUDA** with SSE rubric grading and Relay Bench checks. |
-| [**`rlhf-sft-rubric-evaluator`**](https://github.com/MohammedA18/rlhf-sft-rubric-evaluator) | **AI Evaluation & RLHF** | Weighted multi-turn rubric scoring, Cohen's Kappa &amp; percentage IAA calculator, pairwise preference Elo ranking, and Markdown audit reporter. |
+| [**`rlhf-sft-rubric-evaluator`**](https://github.com/MohammedA18/rlhf-sft-rubric-evaluator) | **AI Eval, SSE Rubrics &amp; Terminal/Compact/Relay Bench** | Multi-turn RLHF/SFT scoring, Cohen's Kappa IAA, Elo ranking, **SSE Rubrics Builder**, **AI Terminal Bench**, **Compact Benching**, and **Relay Bench** across SWE, Agentic AI, SciComp, Mech/Aero, Physics/Math &amp; CUDA. |
 | [**`rsi-adversarial-redteam-suite`**](https://github.com/MohammedA18/rsi-adversarial-redteam-suite) | **RSI &amp; Red Teaming** | Multi-constraint adversarial red-teaming harness, failure-mode classifier, golden-response grounding validator, and hallucination-delta tracker. |
 | [**`enterprise-workflow-automation-engine`**](https://github.com/MohammedA18/enterprise-workflow-automation-engine) | **AI Ops &amp; Automation** | Inspired by **Accenture (2.4 FTEs saved)** &amp; **HCLTech**: SLA lifecycle state machine, bottleneck &amp; capacity forecaster, and executive KPI dashboard generator. |
 | [**`netsec-vpn-diagnostics-kit`**](https://github.com/MohammedA18/netsec-vpn-diagnostics-kit) | **CCNP &amp; VPN Ops** | Enterprise VPN &amp; VoIP/wireline diagnostic parser, automated RCA report builder, and MTTR/SLA escalation tracker. |
@@ -137,7 +136,7 @@ Results-driven **AI Evaluation Engineer, AI Trainer, SSE Rubrics Specialist, and
 
 Active contributor/curator across frontier Python benchmarking and alignment ecosystems (see [**Stars**](https://github.com/MohammedA18?tab=stars) &amp; [**Repositories**](https://github.com/MohammedA18?tab=repositories)):
 
-- **AI Terminal Bench, Compact Benching &amp; Relay Bench:** `terminal-bench`, `terminal-bench-science`, `relay-bench`, `SWE-bench`, `tau-bench`, `inspect_ai`, `lm-evaluation-harness`
+- **AI Terminal Bench, Compact Benching &amp; Relay Bench:** [`terminal-bench`](https://github.com/MohammedA18/terminal-bench), [`terminal-bench-science`](https://github.com/MohammedA18/terminal-bench-science), [`relay-bench`](https://github.com/MohammedA18/relay-bench), `SWE-bench`, `tau-bench`, [`inspect_ai`](https://github.com/MohammedA18/inspect_ai), [`lm-evaluation-harness`](https://github.com/MohammedA18/lm-evaluation-harness)
 - **AI Training, Rubrics &amp; Red Teaming:** `trl` (RLHF/SFT/DPO), `garak` (LLM vulnerability &amp; red-teaming), `deepeval`, `lighteval`, `evals`
 - **STEM, Scientific Computing, Engineering &amp; CUDA (Python):** `cuda-python`, `triton`, `cupy`, `jax`, `scipy`, `sympy`, `OpenMDAO`, `AeroSandbox`, `dolfinx`, `physicsnemo`, `deepxde`
 

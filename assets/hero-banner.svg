@@ -130,27 +130,27 @@
     <!-- Left Content -->
     <g transform="translate(56, 44)">
       <!-- Status Badge -->
-      <rect x="0" y="0" width="445" height="28" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+      <rect x="0" y="0" width="510" height="28" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
       <circle cx="18" cy="14" r="4.5" fill="#34D399" class="live-dot"/>
-      <text x="32" y="18" class="mono" font-size="11" fill="#CBD5E1" letter-spacing="0.6">OPEN TO AI TRAINER • RLHF/SFT/RSI • AI SYSTEMS ROLES</text>
+      <text x="32" y="18" class="mono" font-size="11" fill="#CBD5E1" letter-spacing="0.5">AI EVALUATION ENGINEER • AI TRAINING • SSE RUBRICS • RED TEAMING</text>
 
       <!-- Main Name -->
       <text x="0" y="86" class="sans" font-size="45" font-weight="800" fill="url(#titleGrad)" letter-spacing="-0.8">MOHAMMED ARBAZ ULLA</text>
 
       <!-- Subtitle -->
-      <text x="0" y="122" class="sans" font-size="16.5" font-weight="600" fill="#E2E8F0">
-        AI Trainer &amp; Evaluator  <tspan fill="#38BDF8">|</tspan>  RLHF, SFT &amp; RSI Specialist  <tspan fill="#38BDF8">|</tspan>  Automation Engineer
+      <text x="0" y="122" class="sans" font-size="16" font-weight="600" fill="#E2E8F0">
+        AI Evaluation Engineer  <tspan fill="#38BDF8">|</tspan>  AI Trainer (RLHF/SFT/RSI)  <tspan fill="#38BDF8">|</tspan>  SSE Rubrics &amp; Red Teaming
       </text>
 
       <!-- Animated Accent Bar -->
       <rect x="0" y="142" width="520" height="3.5" rx="2" fill="url(#accentBar)" class="bar-pulse"/>
 
       <!-- Summary Lines -->
-      <text x="0" y="176" class="sans" font-size="14" fill="#94A3B8">
-        7+ years across frontier LLM evaluation (RLHF, SFT, RSI), workflow automation, and VPN ops.
+      <text x="0" y="176" class="sans" font-size="13.8" fill="#94A3B8">
+        7+ years across LLM evaluation, SSE rubric engineering, adversarial red teaming, and automation.
       </text>
-      <text x="0" y="198" class="sans" font-size="14" fill="#94A3B8">
-        Mechanical Engineering rigor, CCNP security depth, and rubric-aligned AI quality assurance.
+      <text x="0" y="198" class="sans" font-size="13.8" fill="#94A3B8">
+        Python, Terminal Bench, Compact/Relay Bench, STEM (Mech/Aero/Physics/Math), CUDA &amp; SWE eval.
       </text>
 
       <!-- Highlight Pills -->

@@ -20,12 +20,12 @@
     <text x="18" y="30" class="sans" font-size="15" font-weight="700" fill="#38BDF8">AI Training &amp; LLM Eval</text>
     <line x1="18" y1="42" x2="256" y2="42" stroke="#1E293B"/>
     <g class="mono" font-size="11.5" fill="#E2E8F0">
-      <rect x="18" y="56" width="238" height="24" rx="5" fill="#132238"/><text x="28" y="72">RLHF &amp; Supervised Fine-Tuning</text>
-      <rect x="18" y="86" width="238" height="24" rx="5" fill="#132238"/><text x="28" y="102">RSI Data Curation &amp; Grounding</text>
-      <rect x="18" y="116" width="238" height="24" rx="5" fill="#132238"/><text x="28" y="132">Rubric &amp; Reward Modeling</text>
+      <rect x="18" y="56" width="238" height="24" rx="5" fill="#132238"/><text x="28" y="72">RLHF, SFT &amp; AI Training</text>
+      <rect x="18" y="86" width="238" height="24" rx="5" fill="#132238"/><text x="28" y="102">SSE Rubrics Building &amp; QA</text>
+      <rect x="18" y="116" width="238" height="24" rx="5" fill="#132238"/><text x="28" y="132">RSI Data Curation &amp; Grounding</text>
       <rect x="18" y="146" width="238" height="24" rx="5" fill="#132238"/><text x="28" y="162">Adversarial Red Teaming</text>
-      <rect x="18" y="176" width="238" height="24" rx="5" fill="#132238"/><text x="28" y="192">Hallucination &amp; Bias Detection</text>
-      <rect x="18" y="206" width="238" height="24" rx="5" fill="#132238"/><text x="28" y="222">IAA Audits &amp; Golden Responses</text>
+      <rect x="18" y="176" width="238" height="24" rx="5" fill="#132238"/><text x="28" y="192">Hallucination &amp; Bias Audits</text>
+      <rect x="18" y="206" width="238" height="24" rx="5" fill="#132238"/><text x="28" y="222">95%+ IAA &amp; Golden Responses</text>
     </g>
   </g>
 
@@ -35,12 +35,12 @@
     <text x="18" y="30" class="sans" font-size="15" font-weight="700" fill="#C084FC">AI Systems &amp; Automation</text>
     <line x1="18" y1="42" x2="256" y2="42" stroke="#1E293B"/>
     <g class="mono" font-size="11.5" fill="#E2E8F0">
-      <rect x="18" y="56" width="238" height="24" rx="5" fill="#1E1B3A"/><text x="28" y="72">Python &amp; Evaluation Harnesses</text>
-      <rect x="18" y="86" width="238" height="24" rx="5" fill="#1E1B3A"/><text x="28" y="102">Workflow Process Automation</text>
-      <rect x="18" y="116" width="238" height="24" rx="5" fill="#1E1B3A"/><text x="28" y="132">Test Case &amp; Edge-Case Design</text>
-      <rect x="18" y="146" width="238" height="24" rx="5" fill="#1E1B3A"/><text x="28" y="162">Code &amp; Security Compliance QA</text>
-      <rect x="18" y="176" width="238" height="24" rx="5" fill="#1E1B3A"/><text x="28" y="192">Root Cause Analysis (RCA)</text>
-      <rect x="18" y="206" width="238" height="24" rx="5" fill="#1E1B3A"/><text x="28" y="222">Data Analytics &amp; KPI Dashboards</text>
+      <rect x="18" y="56" width="238" height="24" rx="5" fill="#1E1B3A"/><text x="28" y="72">Python AI Eval &amp; Harnesses</text>
+      <rect x="18" y="86" width="238" height="24" rx="5" fill="#1E1B3A"/><text x="28" y="102">AI Terminal &amp; Compact Bench</text>
+      <rect x="18" y="116" width="238" height="24" rx="5" fill="#1E1B3A"/><text x="28" y="132">Relay Bench &amp; Agentic AI</text>
+      <rect x="18" y="146" width="238" height="24" rx="5" fill="#1E1B3A"/><text x="28" y="162">SWE, SciComp &amp; CUDA Checks</text>
+      <rect x="18" y="176" width="238" height="24" rx="5" fill="#1E1B3A"/><text x="28" y="192">Mech, Aero, Physics &amp; Math</text>
+      <rect x="18" y="206" width="238" height="24" rx="5" fill="#1E1B3A"/><text x="28" y="222">Workflow Automation &amp; RCA</text>
     </g>
   </g>
 

@@ -7,7 +7,7 @@
 
 <!-- Live Typing Role Ticker -->
 <a href="https://github.com/MohammedA18">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=820&height=42&lines=AI+Trainer+%26+Evaluator+%7C+RLHF%2C+SFT+%26+RSI+Data+Specialist;Adversarial+Red+Teaming+%26+Hallucination+Reduction+(-20%25);AI+Systems+%26+Python+Workflow+Automation+(2.4+FTEs+Saved);CCNP+Network+Security+%7C+Ex-HCLTech+%26+Accenture+Best+Idea+Winner" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=860&height=42&lines=AI+Evaluation+Engineer+%7C+AI+Training+%26+SSE+Rubrics+Building;Adversarial+Red+Teaming+%7C+RLHF%2C+SFT+%26+RSI+Data+Specialist;AI+Terminal+Bench+%7C+Compact+Benching+%26+Relay+Bench+(Python);SWE%2C+Agentic+AI%2C+CUDA%2C+Scientific+Computing%2C+Mech+%26+Aerospace;Accenture+Best+Idea+Award+(2.4+FTEs+Saved)+%7C+HCLTech+%7C+CCNP" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -31,12 +31,13 @@
 
 ## 🎯 Executive Profile
 
-Results-driven **AI Trainer, Technical & Creative Evaluator, and AI Systems / Automation Specialist** with **7+ years of experience** spanning frontier **LLM evaluation (RLHF, SFT, RSI data curation)**, **Python workflow automation**, **cybersecurity & enterprise VPN diagnostics**, and **global telecom lifecycle delivery**.
+Results-driven **AI Evaluation Engineer, AI Trainer, SSE Rubrics Specialist, and AI Systems / Automation Engineer** with **7+ years of experience** spanning frontier **LLM evaluation (RLHF, SFT, RSI data curation)**, **adversarial red teaming**, **AI Terminal Bench / Compact Benching / Relay Bench workflows**, **Python automation**, and **global telecom & cybersecurity operations**.
 
-- 🧠 **AI Evaluation & Alignment:** Built and ranked **500+ RLHF/SFT outputs** (`95%+` IAA accuracy), curated **200+ RSI & golden datasets** (`-20%` hallucination rate), and designed **100+ adversarial red-teaming prompts**.
+- 🧠 **AI Evaluation, Training & SSE Rubrics:** Built and ranked **500+ RLHF/SFT outputs** (`95%+` IAA accuracy), curated **200+ RSI & golden datasets** (`-20%` hallucination rate), designed **100+ adversarial red-teaming prompts**, and authored evidence-backed technical/code audits within strict **24-hour SLAs**.
+- 🧪 **Terminal Bench, Compact Benching & STEM/CUDA Evaluation:** Combining a **B.E. in Mechanical Engineering** with **Python** evaluation harnesses for **AI Terminal Bench**, **Compact Benching**, **Relay Bench**, **SWE**, **Agentic AI**, **Scientific Computing**, **Aerospace & Mechanical Engineering**, **Physics & Mathematics**, and **CUDA** verification.
 - 🏆 **Accenture Best Idea Award:** Engineered a custom workflow automation tool that saved **2.4 FTEs** and eliminated manual order-processing bottlenecks while sustaining **100% on-time delivery & zero backlog**.
 - 🌐 **HCLTech Global Lifecycle & Cybersecurity:** Managed **15+ global enterprise accounts** with **100% ETA/SLA compliance**, resolved enterprise VPN/cybersecurity escalations (accelerating MTTR), and built executive KPI dashboards.
-- 🎓 **Engineering & Credentials:** **CCNP** (Cisco Certified Network Professional, Valid `03/2024 – 03/2027`) + **B.E. in Mechanical Engineering**.
+- 🎓 **Credentials:** **CCNP** (Cisco Certified Network Professional, Valid `03/2024 – 03/2027`) + **B.E. in Mechanical Engineering**.
 
 ---
 
@@ -120,14 +121,25 @@ Results-driven **AI Trainer, Technical & Creative Evaluator, and AI Systems / Au
 
 ---
 
-## 🚀 Featured AI Evaluation, Systems &amp; Automation Repositories
+## 🚀 Featured AI Evaluation, Benchmarking & Systems Repositories
 
 | Repository | Domain | Highlights |
 | :--- | :--- | :--- |
-| [**`rlhf-sft-rubric-evaluator`**](https://github.com/MohammedA18/rlhf-sft-rubric-evaluator) | **AI Evaluation &amp; RLHF** | Weighted multi-turn rubric scoring, Cohen's Kappa &amp; percentage IAA calculator, pairwise preference Elo ranking, and Markdown audit reporter. |
-| [**`rsi-adversarial-redteam-suite`**](https://github.com/MohammedA18/rsi-adversarial-redteam-suite) | **RSI &amp; AI Safety** | Multi-constraint adversarial red-teaming harness, failure-mode classifier, golden-response grounding validator, and hallucination-delta tracker. |
+| [**`ai-terminal-compact-bench`**](https://github.com/MohammedA18/ai-terminal-compact-bench) | **Terminal Bench • SSE Rubrics • Relay Bench** | Python evaluation suite across **SWE, Agentic AI, Scientific Computing, Mechanical & Aerospace Engineering, Physics/Math & CUDA** with SSE rubric grading and Relay Bench checks. |
+| [**`rlhf-sft-rubric-evaluator`**](https://github.com/MohammedA18/rlhf-sft-rubric-evaluator) | **AI Evaluation & RLHF** | Weighted multi-turn rubric scoring, Cohen's Kappa &amp; percentage IAA calculator, pairwise preference Elo ranking, and Markdown audit reporter. |
+| [**`rsi-adversarial-redteam-suite`**](https://github.com/MohammedA18/rsi-adversarial-redteam-suite) | **RSI &amp; Red Teaming** | Multi-constraint adversarial red-teaming harness, failure-mode classifier, golden-response grounding validator, and hallucination-delta tracker. |
 | [**`enterprise-workflow-automation-engine`**](https://github.com/MohammedA18/enterprise-workflow-automation-engine) | **AI Ops &amp; Automation** | Inspired by **Accenture (2.4 FTEs saved)** &amp; **HCLTech**: SLA lifecycle state machine, bottleneck &amp; capacity forecaster, and executive KPI dashboard generator. |
 | [**`netsec-vpn-diagnostics-kit`**](https://github.com/MohammedA18/netsec-vpn-diagnostics-kit) | **CCNP &amp; VPN Ops** | Enterprise VPN &amp; VoIP/wireline diagnostic parser, automated RCA report builder, and MTTR/SLA escalation tracker. |
+
+---
+
+## 🔬 Specialized AI Benchmarking & Evaluation Ecosystem
+
+Active contributor/curator across frontier Python benchmarking and alignment ecosystems (see [**Stars**](https://github.com/MohammedA18?tab=stars) &amp; [**Repositories**](https://github.com/MohammedA18?tab=repositories)):
+
+- **AI Terminal Bench, Compact Benching &amp; Relay Bench:** `terminal-bench`, `terminal-bench-science`, `relay-bench`, `SWE-bench`, `tau-bench`, `inspect_ai`, `lm-evaluation-harness`
+- **AI Training, Rubrics &amp; Red Teaming:** `trl` (RLHF/SFT/DPO), `garak` (LLM vulnerability &amp; red-teaming), `deepeval`, `lighteval`, `evals`
+- **STEM, Scientific Computing, Engineering &amp; CUDA (Python):** `cuda-python`, `triton`, `cupy`, `jax`, `scipy`, `sympy`, `OpenMDAO`, `AeroSandbox`, `dolfinx`, `physicsnemo`, `deepxde`
 
 ---
 
